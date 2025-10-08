@@ -1,0 +1,5 @@
+CREATE TABLE users(user_id int NOT NULL PRIMARY KEY AUTO_INCREMENT ,
+user_name VARCHAR(200) NOT NULL,
+password_hash VARCHAR(250) NOT NULL,
+phone_no VARCHAR(20) NOT NULL
+)
